@@ -1,8 +1,14 @@
 #!/bin/bash
 
+GIT_URL=$1
+
+if [ -z "$GIT_URL" ]; then
+  GIT_URL="https://github.com/alexcasalboni/aws-lambda-power-tuning.git"
+fi
+
 # clone aws-lambda-power-tuning repo if not present
 if [ ! -d ./src/aws-lambda-power-tuning ]; then
-   git clone https://github.com/alexcasalboni/aws-lambda-power-tuning.git ./src/aws-lambda-power-tuning
+   git clone "$GIT_URL" ./src/aws-lambda-power-tuning
 fi
 
 # make sure we're working on the layer folder

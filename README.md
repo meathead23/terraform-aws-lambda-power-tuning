@@ -80,6 +80,7 @@ No modules.
 | <a name="input_lambda_function_prefix"></a> [lambda\_function\_prefix](#input\_lambda\_function\_prefix) | Prefix used for the names of Lambda functions, Step Functions state machines, IAM roles, and IAM policies. | `string` | `"lambda_power_tuning"` | no |
 | <a name="input_permissions_boundary"></a> [permissions\_boundary](#input\_permissions\_boundary) | ARN of the policy that is used to set the permissions boundary for the role. | `string` | `null` | no |
 | <a name="input_role_path_override"></a> [role\_path\_override](#input\_role\_path\_override) | IAM Role path to use for each Lambda function's role, instead of the default path /lambda\_power\_tuning/ (see variable lambda\_function\_prefix). | `string` | `""` | no |
+| <a name="input_source_git_url"></a> [source\_git\_url](#input\_source\_git\_url) | The URL used to pull and build the Lambda images. | `string` | `""` | no |
 | <a name="input_tags"></a> [tags](#input\_tags) | A map of tags to assign to the resources. | `map(string)` | <pre>{<br>  "app": "lambda_power_tuning"<br>}</pre> | no |
 | <a name="input_total_execution_timeout"></a> [total\_execution\_timeout](#input\_total\_execution\_timeout) | Maximum invocation timeout (in seconds) for the Executor step, after which you get a States.Timeout error | `number` | `300` | no |
 | <a name="input_vpc_security_group_ids"></a> [vpc\_security\_group\_ids](#input\_vpc\_security\_group\_ids) | List of security group ids when Lambda Function should run in the VPC. | `list(string)` | `null` | no |

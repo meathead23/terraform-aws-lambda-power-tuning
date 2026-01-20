@@ -546,7 +546,7 @@ resource "terraform_data" "always_replace" {
 
 resource "terraform_data" "build_layer" {
   provisioner "local-exec" {
-    command     = "${path.module}/scripts/build_lambda_layer.sh"
+    command     = "${path.module}/scripts/build_lambda_layer.sh ${var.source_git_url}"
     interpreter = ["bash"]
   }
   lifecycle {

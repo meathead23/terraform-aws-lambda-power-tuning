@@ -43,3 +43,9 @@ variable "total_execution_timeout" {
   type        = number
   default     = 300
 }
+
+variable "source_git_url" {
+  default     = ""
+  type        = string
+  description = "The URL used to pull and build the Lambda images."
+}
